@@ -65,7 +65,7 @@ Necesitas JDK 17 o superior y una base de datos Oracle.
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/Arthur0393/multi-branch-sales-api.git
+   git clone https://github.com/carlosarturo-dev/multi-branch-sales-api.git
    cd multi-branch-sales-api
    ```
 
@@ -114,4 +114,4 @@ src/main/java/com/carlos/almacen
 
 ## Autor
 
-**Carlos Arturo Romero** · [@Arthur0393](https://github.com/Arthur0393)
+**Carlos Arturo Romero** · [@carlosarturo-dev](https://github.com/carlosarturo-dev)
